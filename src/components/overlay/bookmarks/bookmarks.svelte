@@ -1,6 +1,6 @@
 <script lang="ts">
   import { bookmarks_state } from "../../../global/bookmarks.svelte";
-  import Post from "../../feed/post.svelte";
+  import Post from "../../feed/posts/post.svelte";
   import { bookmarks_colors_state } from "../../../global/bookmarks_colors.svelte";
   import BookmarkEditor from "./bookmark_editor.svelte";
 

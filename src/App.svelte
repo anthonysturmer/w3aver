@@ -19,9 +19,11 @@
   import PlansOptions from "./components/overlay/plans-options.svelte";
   import MobileTopBar from "./components/mobile-top-bar.svelte";
   import IframeTopBar from "./components/iframe-top-bar.svelte";
+  import LogIn from "./components/overlay/login.svelte";
  
 
   import { iframe_url } from "./global/iframe.svelte";
+  
 
   const modal_map: Record<string, Component> = {
     LocalData,
@@ -30,6 +32,7 @@
     PlansOptions,
     Settings,
     About,
+    LogIn
   };
 
   type feed_view_input =
@@ -304,19 +307,7 @@
         aria-label="Fechar janela"
         title="Fechar janela"
       >
-        <svg
-          xmlns="http://www.w3.org/2000/svg"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="1.8"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-          aria-hidden="true"
-        >
-          <path d="M9 14 4 9l5-5" />
-          <path d="M4 9h10.5a5.5 5.5 0 0 1 5.5 5.5a5.5 5.5 0 0 1-5.5 5.5H11" />
-        </svg>
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x preview-icon"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
       </button>
       <Active_component />
     </div>
@@ -480,7 +471,7 @@
     z-index: 4;
     
     & svg path {
-      color: rgb(255, 255, 255);
+      color: rgb(61, 61, 61);
     }
   }
 

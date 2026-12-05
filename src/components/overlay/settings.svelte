@@ -1,5 +1,7 @@
 <script lang="ts">
   import { hidden_state, show_profile } from "../../global/hidden.svelte";
+  import { user } from  "../../global/auth.svelte"
+
 </script>
 
 <section class="settings">
@@ -42,6 +44,8 @@
     </div>
   </section>
 
+   {#if user.is_logged_in}
+
   <section class="settings__group">
     <h2 class="settings__group-title">Conta</h2>
 
@@ -62,6 +66,8 @@
       </button>
     </div>
   </section>
+
+  {/if}
 
   <section class="settings__group">
     <h2 class="settings__group-title">Ocultos</h2>
@@ -126,9 +132,6 @@
     width: 100%;
   }
 
-  .settings__group + .settings__group {
-    margin-top: 2px;
-  }
 
   .settings__group-title {
     margin: 0 0 20px;

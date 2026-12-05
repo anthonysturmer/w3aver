@@ -1,6 +1,6 @@
 <script lang="ts">
   import { onMount } from "svelte";
-  import Post from "./post.svelte";
+  import Post from "./posts/post.svelte";
   import { type post_data } from "../../global/bookmarks.svelte";
 
   interface feed_props {

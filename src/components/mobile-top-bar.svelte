@@ -138,8 +138,23 @@
       </svg>
     </button>
 
+
+
+
     <button
-      onclick={() => log_in()}
+
+    onclick={() => {
+    
+    if (user.is_logged_in) {
+
+      on_open_overlay("CreatePost")
+
+    } else {
+
+      on_open_overlay("LogIn")
+    }}}
+
+
       id="settings-button"
       class="user-sidebar__button"
     >

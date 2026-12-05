@@ -12,7 +12,8 @@
 </div>
 
 <style>
-  .subscriptions-box {
+
+.subscriptions-box {
     width: 100%;
     flex: 1;
     display: flex;
@@ -36,7 +37,7 @@
 
       &:hover {
         text-decoration: underline;
-      }
     }
   }
+}
 </style>
